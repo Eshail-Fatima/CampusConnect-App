@@ -1,0 +1,106 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:wght@400;600;700&display=swap');
+:root {
+    --cc-green: #1f6b4a;
+    --cc-green-dark: #164d36;
+    --cc-ink: #1c2b24;
+    --cc-paper: #f6f3ec;
+    --cc-sidebar: #17382c;
+}
+
+body {
+    background: var(--cc-paper);
+    color: var(--cc-ink);
+}
+
+.btn-success {
+    background-color: var(--cc-green);
+    border-color: var(--cc-green);
+}
+
+.btn-success:hover,
+.btn-success:focus {
+    background-color: var(--cc-green-dark);
+    border-color: var(--cc-green-dark);
+}
+
+.btn-outline-success {
+    color: var(--cc-green);
+    border-color: var(--cc-green);
+}
+
+.btn-outline-success:hover,
+.btn-outline-success:focus {
+    background-color: var(--cc-green);
+    border-color: var(--cc-green);
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.auth-wrap {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.auth-card {
+    width: 100%;
+    max-width: 440px;
+}
+
+.app-shell {
+    min-height: 100vh;
+}
+
+.sidebar {
+    width: 240px;
+    background: var(--cc-sidebar);
+    color: #f4f7f5;
+}
+
+.sidebar .nav-link {
+    color: #d7e4dc;
+    border-radius: 0.5rem;
+}
+
+.sidebar .nav-link:hover,
+.sidebar .nav-link.active {
+    color: #fff;
+    background: rgba(255, 255, 255, 0.12);
+}
+
+.topbar {
+    background: #fffdf8;
+    border-bottom: 1px solid #e4dfd4;
+    position: sticky;
+    top: 0;
+    z-index: 1020;
+}
+
+.announcement.pinned {
+    border-left: 4px solid var(--cc-green);
+}
+
+@media (min-width: 992px) {
+    .sidebar-desktop {
+        position: sticky;
+        top: 0;
+        height: 100vh;
+    }
+}
+
+@media (max-width: 991.98px) {
+    .sidebar-desktop {
+        display: none;
+    }
+}
+
+body { font-family: Figtree, system-ui, sans-serif; }
+.card { border: 0; border-radius: 16px; box-shadow: 0 6px 20px rgba(23, 56, 44, .1); }
+.auth-wrap, .hero, .banner { background: linear-gradient(120deg, rgba(14, 52, 36, .85), rgba(31, 107, 74, .45)), url('../images/campus/1.jpg') center / cover, #1f6b4a; }
+.banner { color: #fff; border-radius: 16px; min-height: 170px; display: flex; align-items: flex-end; padding: 1.5rem; border-bottom: 5px solid #c9a227; }
+.auth-card { border-top: 5px solid #c9a227; }
+.logo { height: 48px; margin-right: 8px; }
